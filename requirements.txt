@@ -1,0 +1,13 @@
+# MOSAIC reimplementation - runtime requirements
+#
+# Core (the code intentionally avoids torchvision, timm and medmnist at runtime:
+# augmentation is pure torch, patch tokenisation is a Conv2d/Conv3d, and weights
+# are read from a local .safetensors/.npz file).
+torch>=2.0
+numpy>=1.23
+scikit-learn>=1.0      # ROC-AUC for the MedMNIST metrics
+safetensors>=0.4       # loading the ViT-B/16 checkpoint
+
+# Optional
+tqdm>=4.60             # progress bars (not required)
+huggingface_hub>=0.20  # only if you prefer timm-style weight downloads

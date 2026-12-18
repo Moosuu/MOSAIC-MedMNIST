@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Data / artefacts (never commit these)
+data_28/
+data_prepared/
+data_official/
+data_official_raw/
+data_dummy/
+weights/
+runs/
+*.npz
+*.npy
+*.pt
+*.pth
+*.safetensors
+*.zip
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

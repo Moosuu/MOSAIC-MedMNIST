@@ -1,0 +1,51 @@
+{
+  "checkpoint": "D:\\test-medical\\runs\\joint_native_seed42\\best.pt",
+  "datasets": [
+    "DermaMNIST",
+    "BloodMNIST",
+    "RetinaMNIST",
+    "BreastMNIST",
+    "PneumoniaMNIST",
+    "AdrenalMNIST3D",
+    "VesselMNIST3D",
+    "FractureMNIST3D"
+  ],
+  "cka_pairwise": {
+    "BloodMNIST|DermaMNIST": 0.03751087188720703,
+    "DermaMNIST|RetinaMNIST": 0.1669614315032959,
+    "BreastMNIST|DermaMNIST": 0.2439320981502533,
+    "DermaMNIST|PneumoniaMNIST": 0.04377654194831848,
+    "AdrenalMNIST3D|DermaMNIST": 0.08501885086297989,
+    "DermaMNIST|VesselMNIST3D": 0.04954976588487625,
+    "DermaMNIST|FractureMNIST3D": 0.10130320489406586,
+    "BloodMNIST|RetinaMNIST": 0.11593859642744064,
+    "BloodMNIST|BreastMNIST": 0.1492333859205246,
+    "BloodMNIST|PneumoniaMNIST": 0.026829896494746208,
+    "AdrenalMNIST3D|BloodMNIST": 0.0874919667840004,
+    "BloodMNIST|VesselMNIST3D": 0.03769776225090027,
+    "BloodMNIST|FractureMNIST3D": 0.06566447764635086,
+    "BreastMNIST|RetinaMNIST": 0.16269148886203766,
+    "PneumoniaMNIST|RetinaMNIST": 0.10773386806249619,
+    "AdrenalMNIST3D|RetinaMNIST": 0.06720668822526932,
+    "RetinaMNIST|VesselMNIST3D": 0.04428702965378761,
+    "FractureMNIST3D|RetinaMNIST": 0.07766945660114288,
+    "BreastMNIST|PneumoniaMNIST": 0.1327769011259079,
+    "AdrenalMNIST3D|BreastMNIST": 0.08923758566379547,
+    "BreastMNIST|VesselMNIST3D": 0.09382063895463943,
+    "BreastMNIST|FractureMNIST3D": 0.12215440720319748,
+    "AdrenalMNIST3D|PneumoniaMNIST": 0.06277231127023697,
+    "PneumoniaMNIST|VesselMNIST3D": 0.03221945837140083,
+    "FractureMNIST3D|PneumoniaMNIST": 0.056381046772003174,
+    "AdrenalMNIST3D|VesselMNIST3D": 0.0400230772793293,
+    "AdrenalMNIST3D|FractureMNIST3D": 0.03191138803958893,
+    "FractureMNIST3D|VesselMNIST3D": 0.035168737173080444
+  },
+  "cka_intra_specialist": 0.08004157191940717,
+  "cka_inter_specialist": 0.08603199668938205,
+  "cka_per_specialist": {
+    "A": 0.10680363327264786,
+    "B": 0.1327769011259079,
+    "C": 0.03570106749733289
+  },
+  "weight_cosine": {}
+}
