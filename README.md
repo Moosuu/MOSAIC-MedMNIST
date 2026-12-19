@@ -20,6 +20,7 @@ six imaging modalities) with a **single frozen ImageNet ViT-B/16** and only
 | 2D + 3D in one model | yes, 196 and 512 tokens through the same frozen encoder |
 | Real training (28px reconstruction) | 8 datasets, 6 rounds: **75.46 ACC / 83.65 AUC** (MOSAIC) vs 74.70 / 83.16 (joint) vs 73.96 / 79.21 (single-task) |
 | Real training (official 224/64) | same 8 datasets / 6 rounds: **77.41 / 85.42** (MOSAIC) vs **78.70 / 85.18** (joint) — the paper's large gap does **not** appear at this horizon |
+| **Full run: 18 datasets × 50 rounds (official 224/64, seed 42)** | **82.15 ACC / 90.96 AUC** exact; **83.61 ACC** with the paper's ±1 Retina metric (paper 84.16 / 89.63); 3D mean 74.26 vs paper 74.93; early-stopped at round 22 |
 | Specialist decoupling (weights) | cos(A,B)=+0.032, cos(A,C)=+0.001, cos(B,C)=−0.004 — near-orthogonal, as claimed |
 
 Full numbers, the schedule trap that flips the ranking, and an honest discussion of which
