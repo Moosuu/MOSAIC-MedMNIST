@@ -1,8 +1,16 @@
-"""Compare the full 18-dataset MOSAIC run against Table 1 of the paper."""
+"""Compare a full 18-dataset MOSAIC run against Table 1 of the paper.
+
+    python tools/compare_full_run.py --run ../runs/full_seed456
+"""
+import argparse
 import json
 from pathlib import Path
 
-RUN = Path(r"D:\test-medical\runs\full_seed42")
+_ap = argparse.ArgumentParser()
+_ap.add_argument("--run", default=str(Path(__file__).resolve().parents[2] / "runs" / "full_seed42"))
+_args = _ap.parse_args()
+
+RUN = Path(_args.run)
 s = json.loads((RUN / "summary.json").read_text(encoding="utf-8"))
 test = s["test"]
 teacher = s.get("teacher_test")
